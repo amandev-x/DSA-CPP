@@ -4,9 +4,13 @@ using namespace std;
 
 void leftRotate(int arr[], int n, int k) {
 
+    if (n <= 0) {
+        return;
+    }
+
     int rotate = k % n;
 
-    if (rotate == 0 || n <= 0) {
+    if (rotate == 0) {
         return;
     }
 
