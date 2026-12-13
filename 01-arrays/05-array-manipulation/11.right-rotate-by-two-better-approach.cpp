@@ -3,9 +3,14 @@
 using namespace std;
 
 void rightRotate(int arr[], int n, int k) {
+
+    if (n <= 0) {
+        return;
+    }
+
     int rotate = k % n;
 
-    if (rotate == 0 || n <= 0) {
+    if (rotate == 0) {
         return;
     }
 
@@ -23,7 +28,7 @@ void rightRotate(int arr[], int n, int k) {
 int main() {
     int arr[] = {10, 20, 30, 40, 50, 60};
     int size = sizeof(arr) / sizeof(arr[0]);
-    int k = 14; // 50, 60, 10, 20, 30, 40
+    int k = 3;
 
     rightRotate(arr, size, k);
 
